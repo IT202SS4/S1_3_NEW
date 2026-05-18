@@ -1,0 +1,54 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36">
+  <diagram id="f4wvzWC8d1YAbZyRMml2" name="Page-2">
+    <mxGraphModel dx="774" dy="644" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bccxHl81ffES09_2eaYt-7" edge="1" parent="1" source="bccxHl81ffES09_2eaYt-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bccxHl81ffES09_2eaYt-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bccxHl81ffES09_2eaYt-9" edge="1" parent="1" source="bccxHl81ffES09_2eaYt-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bccxHl81ffES09_2eaYt-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="220" />
+              <mxPoint x="340" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bccxHl81ffES09_2eaYt-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;h3&gt;&lt;strong&gt;students&lt;/strong&gt;&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;🔑 &lt;code&gt;student_id&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;fullname&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;birth_date&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;class&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="160" width="180" x="90" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="bccxHl81ffES09_2eaYt-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;h3&gt;&lt;strong&gt;loan_details&lt;/strong&gt;&lt;/h3&gt;&lt;h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;🔑 &lt;code&gt;loan_detail_id&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;loan_card_id&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;book_id&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;status&lt;/code&gt; &lt;em&gt;(Returned / Not Returned)&lt;/em&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="160" width="180" x="80" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="bccxHl81ffES09_2eaYt-11" edge="1" parent="1" source="bccxHl81ffES09_2eaYt-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bccxHl81ffES09_2eaYt-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bccxHl81ffES09_2eaYt-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;h3&gt;&lt;strong&gt;loan_cards&lt;/strong&gt;&lt;/h3&gt;&lt;h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;🔑 &lt;code&gt;loan_card_id&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;student_id&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;loan_date&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;due_date&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="160" width="180" x="360" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="bccxHl81ffES09_2eaYt-8" edge="1" parent="1" source="bccxHl81ffES09_2eaYt-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="bccxHl81ffES09_2eaYt-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bccxHl81ffES09_2eaYt-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;h3&gt;&lt;strong&gt;books&lt;/strong&gt;&lt;/h3&gt;&lt;h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;🔑 &lt;code&gt;book_id&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;title&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;year&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;genre&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="160" width="180" x="610" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="bccxHl81ffES09_2eaYt-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;h3&gt;&lt;strong&gt;librarians&lt;/strong&gt;&lt;/h3&gt;&lt;h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;🔑 &lt;code&gt;librarian_id&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;name&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;white-space: pre-wrap;&quot;&gt;&lt;code&gt;hire_date&lt;/code&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/h3&gt;" vertex="1">
+          <mxGeometry height="160" width="180" x="360" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="bccxHl81ffES09_2eaYt-6" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Loans" vertex="1">
+          <mxGeometry height="80" width="80" x="410" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="bccxHl81ffES09_2eaYt-10" edge="1" parent="1" source="bccxHl81ffES09_2eaYt-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.792;entryY=0.65;entryDx=0;entryDy=0;entryPerimeter=0;" target="bccxHl81ffES09_2eaYt-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="270" />
+              <mxPoint x="550" y="270" />
+              <mxPoint x="550" y="282" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
